@@ -1,1 +1,1 @@
-{"rewrites":[{"destination":"/api/index.py","source":"/api/health"},{"destination":"/api/index.py","source":"/api/post"}]}
+{"functions":{"api/health.py":{"maxDuration":30},"api/post.py":{"maxDuration":30}}}
